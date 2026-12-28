@@ -6,7 +6,7 @@ while True:
             "SHEESH": "onaylamak"
             "AGGRO": "agresifleşmek/sinirlenmek"
             }
-    print("Sözlük: CORNY, LMFAO, ROFL")
+    print("Sözlük: AGGRO, SHEESH, CORNY, LMFAO, ROFL")
     kelime = input("Anlamadığın bir kelime yaz: ")
     if kelime in meme_sozlugu.keys():
         print("CORNY: Garip ya da utandırıcı bir şey")
